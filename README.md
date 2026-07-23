@@ -5,7 +5,7 @@
   <a href="https://sabinomonte.ch"><img src="https://img.shields.io/badge/sabinomonte.ch-000000?style=flat-square&logo=safari&logoColor=white"/></a>
   <a href="mailto:contact@sabinomonte.dev"><img src="https://img.shields.io/badge/contact@sabinomonte.dev-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/sabino-monte/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Lausanne%2C%20CH-grey?style=flat-square&logo=googlemaps&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Renens%2C%20CH-grey?style=flat-square&logo=googlemaps&logoColor=white"/>
 </p>
 
 <p align="center">
