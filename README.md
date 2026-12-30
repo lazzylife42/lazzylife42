@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Sabino Monte, Data &amp; AI Engineer, Lausanne" width="100%">
+  <img src="banner-light.svg" alt="Sabino Monte, lazzylife42, Data &amp; AI Engineer" width="100%">
 </picture>
 
 I build data pipelines and AI tools people can rely on.
